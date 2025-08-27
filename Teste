@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agenda de Treinamentos – Teste Lu.ma</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --brand: #0b5fff; /* ajuste se quiser aproximar do visual FEBRAFAR */
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    header h1 { margin: 0 0 4px; font-size: 28px; }
+    header p  { margin: 0 0 24px; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,.04);
+    }
+    /* iframe responsivo */
+    .embed {
+      position: relative;
+      width: 100%;
+      /* altura mínima em mobile */
+      min-height: 520px;
+    }
+    .embed iframe {
+      position: relative;
+      width: 100%;
+      height: 700px; /* ajuste se quiser mais/menos altura no desktop */
+      border: 1px solid #bfcbda88;
+      border-radius: 8px;
+    }
+    footer {
+      margin: 20px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .embed iframe { height: 560px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Agenda de Treinamentos</h1>
+      <p>Eventos sincronizados via Lu.ma (exemplo de embed).</p>
+    </header>
+
+    <div class="card">
+      <div class="embed">
+        <!-- seu iframe do Lu.ma -->
+        <iframe
+          src="https://lu.ma/embed/calendar/cal-MPJREjwOCuNjYke/events"
+          width="600"
+          height="450"
+          frameborder="0"
+          style="border: 1px solid #bfcbda88; border-radius: 8px;"
+          allowfullscreen
+          aria-hidden="false"
+          tabindex="0"
+        ></iframe>
+      </div>
+      <footer>
+        Dica: para ajustar a altura, altere <code>height</code> no CSS do iframe (acima).
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
